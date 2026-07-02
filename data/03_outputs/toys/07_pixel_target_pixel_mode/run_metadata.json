@@ -1,0 +1,19 @@
+{
+  "source": "C:\\Users\\zivko.juznic\\Dev\\other\\leaf2parrot\\data\\01_raw\\input_leaf.jpg",
+  "target": "C:\\Users\\zivko.juznic\\Dev\\other\\leaf2parrot\\data\\01_raw\\input_target_parrot.png",
+  "source_mask": null,
+  "source_uses_background": false,
+  "source_mask_ignored": false,
+  "target_mask": null,
+  "target_uses_background": false,
+  "target_mask_ignored": false,
+  "target_score_mode": "pixel",
+  "resolved_target_score_mode": "pixel",
+  "keep_all_components": false,
+  "source_threshold": 20.0,
+  "target_threshold": 20.0,
+  "mask_threshold": 0,
+  "crop_margin": 8,
+  "intermediate_dir": "C:\\Users\\zivko.juznic\\Dev\\other\\leaf2parrot\\data\\02_intermediate\\toys\\07_pixel_target_pixel_mode",
+  "output_dir": "C:\\Users\\zivko.juznic\\Dev\\other\\leaf2parrot\\data\\03_outputs\\toys\\07_pixel_target_pixel_mode"
+}
