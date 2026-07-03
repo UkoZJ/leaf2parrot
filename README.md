@@ -138,3 +138,20 @@ Toy overview:
 - `toy_06_pixel_target_natural_mode.ps1`: forces `--target-score-mode natural` on the pixel-art target.
 - `toy_07_pixel_target_pixel_mode.ps1`: forces `--target-score-mode pixel` on the pixel-art target. Compare this directly with toy 06 to see the score-mode effect on the same target.
 - `toy_08_photo_target_natural_mode.ps1`: uses the attached parrot photo target with `--target-score-mode natural`.
+
+## Short tutorial
+
+The clearest score-mode comparison is between `toy_07_pixel_target_pixel_mode` and `toy_08_photo_target_natural_mode`.
+
+- The first result uses a pixel-art target with `--target-score-mode pixel`.
+- The second result uses a photographic target with `--target-score-mode natural`.
+
+This side-by-side figure shows the raw source leaf and the two resulting targets:
+
+![Source leaf and tutorial target outputs](data/03_outputs/tutorial/toy_07_vs_08_comparison.png)
+
+To regenerate these tutorial assets:
+
+```powershell
+C:\Users\zivko.juznic\AppData\Local\miniforge3\Scripts\mamba.exe run -n leaf2parrot python scripts/build_readme_tutorial_assets.py
+```
