@@ -1,6 +1,29 @@
 # leaf2parrot
 
-Object-neutral leaf-to-target reconstruction.
+A general image-to-shape reconstruction tool.
+
+## Overview
+
+`leaf2parrot` takes pixels from a source image and reorganizes them to reconstruct the silhouette of a target image. The source and target can be segmented automatically or controlled with manual masks, and the pipeline can adapt its scoring strategy to either natural-image targets or pixel-art / icon-like targets.
+
+The main goal of the app is to preserve the visual material of the source image while remapping it into the structure of a different target object.
+
+## Short tutorial
+
+The clearest quick example is to keep the same source image and compare two different target styles:
+
+- a pixel-art target reconstructed with `--target-score-mode pixel`
+- a photographic target reconstructed with `--target-score-mode natural`
+
+This side-by-side figure shows the source image and the two resulting outputs:
+
+![Source image and two target-style outputs](data/03_outputs/tutorial/toy_07_vs_08_comparison.png)
+
+To regenerate this tutorial asset:
+
+```powershell
+C:\Users\zivko.juznic\AppData\Local\miniforge3\Scripts\mamba.exe run -n leaf2parrot python scripts/build_readme_tutorial_assets.py
+```
 
 ## Project layout
 
@@ -138,20 +161,3 @@ Toy overview:
 - `toy_06_pixel_target_natural_mode.ps1`: forces `--target-score-mode natural` on the pixel-art target.
 - `toy_07_pixel_target_pixel_mode.ps1`: forces `--target-score-mode pixel` on the pixel-art target. Compare this directly with toy 06 to see the score-mode effect on the same target.
 - `toy_08_photo_target_natural_mode.ps1`: uses the attached parrot photo target with `--target-score-mode natural`.
-
-## Short tutorial
-
-The clearest score-mode comparison is between `toy_07_pixel_target_pixel_mode` and `toy_08_photo_target_natural_mode`.
-
-- The first result uses a pixel-art target with `--target-score-mode pixel`.
-- The second result uses a photographic target with `--target-score-mode natural`.
-
-This side-by-side figure shows the raw source leaf and the two resulting targets:
-
-![Source leaf and tutorial target outputs](data/03_outputs/tutorial/toy_07_vs_08_comparison.png)
-
-To regenerate these tutorial assets:
-
-```powershell
-C:\Users\zivko.juznic\AppData\Local\miniforge3\Scripts\mamba.exe run -n leaf2parrot python scripts/build_readme_tutorial_assets.py
-```
